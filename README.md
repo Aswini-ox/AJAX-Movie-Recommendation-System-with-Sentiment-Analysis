@@ -1,15 +1,12 @@
 # 🎬 AJAX Movie Recommendation System with Sentiment Analysis
 
-\<p align="center">
-&#x20; \<b>Discover Movies • Explore Reviews • Understand Audience Sentiment\</b>
-\</p>
+<p align="center">
+  <b>Discover Movies • Explore Reviews • Understand Audience Sentiment</b>
+</p>
 
-\<p align="center">
-&#x20; A smart and interactive movie recommendation platform designed to help users explore movies and understand audience opinions through sentiment analysis.
-\</p>
-
----
-
+<p align="center">
+  A smart and interactive movie recommendation platform designed to help users explore movies and understand audience opinions through sentiment analysis.
+</p>
 ## 🌟 About The Project
 
 The **AJAX Movie Recommendation System with Sentiment Analysis** is a web-based application that helps users discover movies and explore audience feedback.
