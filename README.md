@@ -97,4 +97,4 @@ This project is available for educational and learning purposes.
 
 ---
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
+<p align="center">   ⭐ If you find this project interesting, consider giving it a star! </p>
